@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "98655135971",
+    "project_id": "ezzyshop-ezzyshop",
+    "storage_bucket": "ezzyshop-ezzyshop.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:98655135971:android:15382592508dbff75afdd6",
+        "android_client_info": {
+          "package_name": "com.maheshz.ezzyShop"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAOCCNaDxtH6X4HMUJ6upCT_cMx41pwsDc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
